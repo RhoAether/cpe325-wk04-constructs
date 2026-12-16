@@ -1,8 +1,8 @@
 # CPE325.23 Week 4 Lab - Programming Constructs
 ## Team
-- Name 1 (role: coder/tester/recorder)
-- Name 2 (role: ...)
-- Name 3 (role: ...)
+- Name 1 (role: recorder)
+- Name 2 (role: coder)
+- Name 3 (role: tester)
 ## Environment (exact versions)
 - Python: 3.x.x (run: python --version)
 - Editor: <name + version>
