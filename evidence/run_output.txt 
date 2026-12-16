@@ -1,0 +1,8 @@
+@knowetzquie ➜ /workspaces/cpe325-wk04-constructs (main) $ python3 --version
+    Python 3.14.2
+
+@knowetzquie ➜ /workspaces/cpe325-wk04-constructs (main) $ python3 src/clinic_report*
+    input: [12, 15, 0, 14, 18, 0, 16]
+    total: 75
+    average: 10.714285714285714
+    zero days: 2
