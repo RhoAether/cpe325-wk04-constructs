@@ -4,9 +4,9 @@
 - Name 2 (role: coder)
 - Name 3 (role: tester)
 ## Environment (exact versions)
-- Python: 3.x.x (run: python --version)
-- Editor: <name + version>
-- OS: <e.g., Windows 11 / Ubuntu 22.04>
+- Python: 3.14.2 (run: python --version)
+- Editor: Github Codespace
+- OS: Windows 10
 ## How to run
 ```bash
 python --version
