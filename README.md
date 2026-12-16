@@ -1,8 +1,8 @@
 # CPE325.23 Week 4 Lab - Programming Constructs
 ## Team
-- Name 1 (role: recorder)
-- Name 2 (role: coder)
-- Name 3 (role: tester)
+- Name: Noetzki Antolijao (role: recorder)
+- Name: Rhoder Bornea (role: coder)
+- Name: Gwen Vincent Nicole Tecson (role: tester)
 ## Environment (exact versions)
 - Python: 3.14.2 (run: python --version)
 - Editor: Github Codespace
